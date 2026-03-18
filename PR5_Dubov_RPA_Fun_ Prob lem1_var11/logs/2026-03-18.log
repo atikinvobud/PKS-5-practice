@@ -1,0 +1,41 @@
+2026-03-18T18:31:06+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\process\Процесс 1.json
+2026-03-18T18:31:10+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\resource\42346a1f-44b5-46a0-b233-efd3242907b5\robo_425.py
+2026-03-18T18:31:24+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\resource\42346a1f-44b5-46a0-b233-efd3242907b5\robo_425.py
+2026-03-18T18:31:24+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\process\Процесс 1.json
+2026-03-18T18:38:26+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\process\Процесс 1.json
+2026-03-18T18:38:28+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\resource\e4ae2e81-9f66-44e6-8e50-1f4a66d164c4\robo_425.py
+2026-03-18T18:38:34+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\process\Процесс 1.json
+2026-03-18T18:40:37+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\process\Процесс 1.json
+2026-03-18T18:40:39+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\resource\df1c97b1-b38c-410d-b655-5cfe09f43792\robo_425.py
+2026-03-18T18:40:39+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\resource\df1c97b1-b38c-410d-b655-5cfe09f43792\robo_425.py Ошибка: list indices must be integers or slices, not str
+2026-03-18T18:40:39+0300 Окно выполнения: Процесс 1: ERROR:  ["list indices must be integers or slices, not str"]
+2026-03-18T18:40:45+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\process\Процесс 1.json
+2026-03-18T18:41:04+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\process\Процесс 1.json
+2026-03-18T18:41:05+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\resource\9531eb6a-f885-494e-864a-9a0d4c2f6d28\robo_425.py
+2026-03-18T18:41:05+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\resource\9531eb6a-f885-494e-864a-9a0d4c2f6d28\robo_425.py Ошибка: list indices must be integers or slices, not str
+2026-03-18T18:41:05+0300 Окно выполнения: Процесс 1: ERROR:  ["list indices must be integers or slices, not str"]
+2026-03-18T18:41:17+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\process\Процесс 1.json
+2026-03-18T18:42:05+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\process\Процесс 1.json
+2026-03-18T18:42:07+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\resource\29e81f85-ee20-444f-9e95-f5684f556fc3\robo_425.py
+2026-03-18T18:42:23+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\resource\29e81f85-ee20-444f-9e95-f5684f556fc3\robo_425.py
+2026-03-18T18:42:23+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\process\Процесс 1.json
+2026-03-18T18:46:11+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\process\Процесс 1.json
+2026-03-18T18:46:14+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\resource\36e13b81-8519-45db-856b-5db4754e778d\robo_425.py
+2026-03-18T18:46:29+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\resource\36e13b81-8519-45db-856b-5db4754e778d\robo_425.py
+2026-03-18T18:46:30+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\process\Процесс 1.json
+2026-03-18T18:47:56+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\process\Процесс 1.json
+2026-03-18T18:47:58+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\resource\e0757178-f7c3-4968-bc75-f32c8aa825a3\robo_425.py
+2026-03-18T18:48:07+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\resource\e0757178-f7c3-4968-bc75-f32c8aa825a3\robo_425.py
+2026-03-18T18:48:07+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\process\Процесс 1.json
+2026-03-18T18:58:03+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\process\Процесс 1.json
+2026-03-18T18:58:05+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\resource\9043ddef-f662-45dc-beca-3b02cc4c23d4\robo_425.py
+2026-03-18T18:58:16+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\resource\9043ddef-f662-45dc-beca-3b02cc4c23d4\robo_425.py
+2026-03-18T18:58:17+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\process\Процесс 1.json
+2026-03-18T19:01:56+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\process\Процесс 1.json
+2026-03-18T19:01:57+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\resource\04441275-74c0-4777-909c-42201d97850c\robo_425.py
+2026-03-18T19:02:17+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\resource\04441275-74c0-4777-909c-42201d97850c\robo_425.py
+2026-03-18T19:02:17+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\process\Процесс 1.json
+2026-03-18T19:12:19+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\process\Процесс 1.json
+2026-03-18T19:12:20+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\resource\a6d5f1ea-ed52-467a-8ccf-6a98b40dff8b\robo_425.py
+2026-03-18T19:12:24+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\resource\a6d5f1ea-ed52-467a-8ccf-6a98b40dff8b\robo_425.py
+2026-03-18T19:12:25+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_ Prob lem1_var11\process\Процесс 1.json

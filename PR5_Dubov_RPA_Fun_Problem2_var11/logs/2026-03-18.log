@@ -1,0 +1,25 @@
+2026-03-18T19:18:55+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_Problem2_var11\process\Процесс 1.json
+2026-03-18T19:18:56+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_Problem2_var11\resource\f27f89a0-7399-4f6f-a686-09dd1cbf8e47\bot_814.py
+2026-03-18T19:19:05+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_Problem2_var11\resource\f27f89a0-7399-4f6f-a686-09dd1cbf8e47\bot_814.py
+2026-03-18T19:19:06+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_Problem2_var11\process\Процесс 1.json
+2026-03-18T19:45:27+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_Problem2_var11\process\Процесс 1.json
+2026-03-18T19:45:29+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_Problem2_var11\resource\ae798699-2f17-491b-9070-3d1dd9766fb6\bot_814.py
+2026-03-18T19:45:29+0300 ERROR: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_Problem2_var11\resource\ae798699-2f17-491b-9070-3d1dd9766fb6\bot_814.py Ошибка: list indices must be integers or slices, not str
+2026-03-18T19:45:29+0300 Окно выполнения: Процесс 1: ERROR:  ["list indices must be integers or slices, not str"]
+2026-03-18T19:45:33+0300 ERROR: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_Problem2_var11\process\Процесс 1.json
+2026-03-18T19:45:44+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_Problem2_var11\process\Процесс 1.json
+2026-03-18T19:45:46+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_Problem2_var11\resource\eff8fe17-565e-4d15-82e2-774ccc578dc3\bot_814.py
+2026-03-18T19:46:32+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_Problem2_var11\resource\eff8fe17-565e-4d15-82e2-774ccc578dc3\bot_814.py
+2026-03-18T19:46:33+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_Problem2_var11\process\Процесс 1.json
+2026-03-18T19:51:22+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_Problem2_var11\process\Процесс 1.json
+2026-03-18T19:51:24+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_Problem2_var11\resource\ca1d114f-71c6-4dd5-8102-98006280bd82\bot_814.py
+2026-03-18T19:51:35+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_Problem2_var11\resource\ca1d114f-71c6-4dd5-8102-98006280bd82\bot_814.py
+2026-03-18T19:51:36+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_Problem2_var11\process\Процесс 1.json
+2026-03-18T19:51:49+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_Problem2_var11\process\Процесс 1.json
+2026-03-18T19:51:50+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_Problem2_var11\resource\992dd74d-e273-4fb5-952b-e6a61dd24872\bot_814.py
+2026-03-18T19:52:01+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_Problem2_var11\resource\992dd74d-e273-4fb5-952b-e6a61dd24872\bot_814.py
+2026-03-18T19:52:02+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_Problem2_var11\process\Процесс 1.json
+2026-03-18T23:12:57+0300 INFO: Запуск процесса из студии разработки. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_Problem2_var11\process\Процесс 1.json
+2026-03-18T23:13:00+0300 INFO: Старт робота: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_Problem2_var11\resource\d61786bf-dcf7-4002-a24c-2822171c8e75\bot_814.py
+2026-03-18T23:13:44+0300 INFO: Завершение работы робота: C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_Problem2_var11\resource\d61786bf-dcf7-4002-a24c-2822171c8e75\bot_814.py
+2026-03-18T23:13:46+0300 INFO: Завершение выполнения процесса. C:\Users\dubov\OneDrive\Рабочий стол\PR5_Dubov_RPA_Fun_Problem2_var11\process\Процесс 1.json
